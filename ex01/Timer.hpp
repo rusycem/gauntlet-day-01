@@ -2,10 +2,10 @@
 
 class Timer {
 private:
-    int elapsedMs;
+    int m_elapsedMs;
 
 public:
     Timer(int startMs);
     void advance(int deltaMs);
     int elapsedMs() const;
-}
+};
